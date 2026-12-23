@@ -1,2 +1,3 @@
 # Student-skill-development-portal
-Student can be login.
+Student skill development portal is a web application.
+.
